@@ -219,6 +219,17 @@ const StyledMarkdown = styled.div`
     max-width: 100%;
   }
 
+  & .gatsby-resp-image-wrapper {
+    float: none !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  & figure.gatsby-resp-image-figure {
+    float: none;
+    margin: 0 0 16px 0;
+  }
+
   & figcaption {
     margin-top: 5px;
     text-align: center;

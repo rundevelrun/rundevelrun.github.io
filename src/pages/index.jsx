@@ -45,8 +45,8 @@ const Search = ({ data }) => {
       <Bio/>
       <VerticalSpace size={30} />
       <SearchWrapper>
-        <Badge badgeContent={filteredPosts.length} color="warning" max={99} showZero={true}
-        sx={{top:'5px', left: '2px'}}>
+        <Badge badgeContent={filteredPosts.length} color="primary" max={99} showZero={true}
+        sx={{top:'5px', left: '2px', '& .MuiBadge-badge': {backgroundColor: '#0969DA'}}}>
         </Badge>
         <TextField
           onChange={e => setQuery(e.target.value)}
