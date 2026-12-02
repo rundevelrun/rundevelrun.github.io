@@ -1,5 +1,6 @@
 import React from "react"
 import styled from "styled-components"
+import { Link as GatsbyLink } from "gatsby"
 
 import {
   FaGithub,
@@ -62,6 +63,26 @@ const LinksWrapper = styled.div`
 
   & a:hover svg path {
     fill: ${props => props.theme.colors.text};
+  }
+`
+
+const ProjectsLink = styled(GatsbyLink)`
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 12px;
+  border: 1px solid ${props => props.theme.colors.border};
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: ${props => props.theme.colors.secondaryText};
+  text-decoration: none;
+  vertical-align: top;
+  transition: border-color 0.2s, color 0.2s;
+
+  &:hover {
+    border-color: ${props => props.theme.colors.pointColor};
+    color: ${props => props.theme.colors.pointColor};
   }
 `
 
@@ -132,6 +153,7 @@ const Bio = () => {
           <Link link={link}>
             <FaLink />
           </Link>
+          <ProjectsLink to="/projects/">만든 것들 →</ProjectsLink>
         </LinksWrapper>
       </div>
     </BioWrapper>
