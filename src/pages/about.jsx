@@ -3,6 +3,7 @@ import styled from "styled-components"
 import SEO from "components/SEO"
 import Layout from "components/Layout"
 import VerticalSpace from "components/VerticalSpace"
+import { Link } from "gatsby"
 import { FaGithub } from "react-icons/fa"
 import { FaRegEnvelope } from "react-icons/fa6"
 import { siteUrl } from "../../blog-config"
@@ -77,6 +78,16 @@ const ContactItem = styled.a`
   }
 `
 
+const MoreLink = styled(Link)`
+  color: ${props => props.theme.colors.pointColor};
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover {
+    text-decoration: underline;
+  }
+`
+
 const Divider = styled.hr`
   border: none;
   border-top: 1px solid ${props => props.theme.colors.divider};
@@ -118,6 +129,17 @@ const AboutPage = () => {
             <Tag>Vibe Coding</Tag>
             <Tag>Side Project</Tag>
           </TagList>
+        </Section>
+
+        <Divider />
+
+        <Section>
+          <SectionTitle>만든 것들</SectionTitle>
+          <Paragraph>
+            일본 세금 계산기(手取り·ふるさと納税·自動車税), 漢字読みクイズ, 고양이 퍼즐 おひるねこ 같은
+            Android 앱과 웹사이트를 혼자 만들고 운영하고 있어요.{" "}
+            <MoreLink to="/projects">전체 목록 보기 →</MoreLink>
+          </Paragraph>
         </Section>
 
         <Divider />

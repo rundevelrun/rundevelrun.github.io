@@ -44,6 +44,7 @@ const Footer = () => {
   return (
     <FooterWrapper>
         <FooterLinks>
+          <Link to="/projects">Projects</Link>
           <Link to="/about">About</Link>
           <Link to="/privacy-policy">Privacy Policy</Link>
         </FooterLinks>
