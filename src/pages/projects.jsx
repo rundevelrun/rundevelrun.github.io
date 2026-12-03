@@ -15,7 +15,6 @@ const APPS = [
   { icon: "furusato-app.webp", name: "ふるさと納税 上限額", desc: "후루사토 납세 공제 한도액 계산기", play: play("furusato") },
   { icon: "jidoshazei-app.webp", name: "自動車税 計算", desc: "일본 자동차세·중량세·경자동차세 계산기", site: "https://kuruma.rundevelrun.com/", play: play("jidoshazei") },
   { icon: "ikukyu-app.webp", name: "育休・産休 給付金計算", desc: "일본 출산·육아휴직 급여 부부 합산 계산기", site: "https://ikukyu.rundevelrun.com/", play: play("ikukyu") },
-  { icon: "tsunahiki-app.webp", name: "한일 줄다리기", desc: "진돗개 팀 vs 시바견 팀 실시간 줄다리기", site: "https://tug.rundevelrun.com/", soon: true },
 ]
 
 const SITES = [
