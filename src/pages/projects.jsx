@@ -8,6 +8,7 @@ import { siteUrl } from "../../blog-config"
 const play = id => `https://play.google.com/store/apps/details?id=com.rundevelrun.${id}`
 
 const APPS = [
+  { icon: "nanpure-app.webp", name: "낮잠냥 스도쿠 (おひるねこナンプレ)", desc: "푸는 동안 광고 없는 큰 글씨 스도쿠", site: "https://neko.rundevelrun.com/", play: play("nanpure") },
   { icon: "jareneko-app.webp", name: "골목냥 놀이대장 (じゃれねこ社長)", desc: "고양이 60마리와 장난감으로 노는 탭 RPG", site: "https://neko.rundevelrun.com/", play: play("jareneko") },
   { icon: "kanjiyomi-app.webp", name: "漢字読みクイズ", desc: "일본 상용한자 2,136자 읽기 퀴즈", site: "https://kanji.rundevelrun.com/", play: play("kanjiyomi") },
   { icon: "nekopittan-app.webp", name: "딱맞냥 (ねこぴったん)", desc: "고양이를 상자에 빈틈없이 채우는 퍼즐 게임", site: "https://neko.rundevelrun.com/", play: play("nekopittan") },
