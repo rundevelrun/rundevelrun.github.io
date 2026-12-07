@@ -8,11 +8,13 @@ import { siteUrl } from "../../blog-config"
 const play = id => `https://play.google.com/store/apps/details?id=com.rundevelrun.${id}`
 
 const APPS = [
-  { icon: "nanpure-app.webp", name: "낮잠냥 스도쿠 (おひるねこナンプレ)", desc: "푸는 동안 광고 없는 큰 글씨 스도쿠", site: "https://neko.rundevelrun.com/", play: play("nanpure") },
+  { icon: "catnap-app.webp", name: "쿨쿨냥 (すやすやねこ)", desc: "줄·칸·무늬마다 고양이 한 마리씩 재우는 논리 퍼즐", site: "https://neko.rundevelrun.com/", play: play("catnap") },
+  { icon: "pokaham-app.webp", name: "최애바인더 (推しバインダー)", desc: "최애 영상·포카를 바인더처럼 모으고 링크로 공유", site: "https://pokaham.rundevelrun.com/", play: play("pokaham") },
+  { icon: "nanpure-app.webp", name: "낮잠냥 스도쿠 (ひなたねこナンプレ)", desc: "푸는 동안 광고 없는 큰 글씨 스도쿠", site: "https://neko.rundevelrun.com/", play: play("nanpure") },
   { icon: "jareneko-app.webp", name: "골목냥 놀이대장 (じゃれねこ社長)", desc: "고양이 60마리와 장난감으로 노는 탭 RPG", site: "https://neko.rundevelrun.com/", play: play("jareneko") },
   { icon: "kanjiyomi-app.webp", name: "漢字読みクイズ", desc: "일본 상용한자 2,136자 읽기 퀴즈", site: "https://kanji.rundevelrun.com/", play: play("kanjiyomi") },
   { icon: "nekopittan-app.webp", name: "딱맞냥 (ねこぴったん)", desc: "고양이를 상자에 빈틈없이 채우는 퍼즐 게임", site: "https://neko.rundevelrun.com/", play: play("nekopittan") },
-  { icon: "ohiruneko-app.webp", name: "낮잠냥 (おひるねこ)", desc: "고양이를 방석 옆에 앉히는 논리 퍼즐 게임", site: "https://neko.rundevelrun.com/", play: play("ohiruneko") },
+  { icon: "ohiruneko-app.webp", name: "낮잠냥 (ひなたねこ)", desc: "고양이를 방석 옆에 앉히는 논리 퍼즐 게임", site: "https://neko.rundevelrun.com/", play: play("ohiruneko") },
   { icon: "tedori-app.webp", name: "手取り計算", desc: "일본 연봉·월급 실수령액(手取り) 계산기", site: "https://tedori.rundevelrun.com/", play: play("tedori") },
   { icon: "furusato-app.webp", name: "ふるさと納税 上限額", desc: "후루사토 납세 공제 한도액 계산기", play: play("furusato") },
   { icon: "jidoshazei-app.webp", name: "自動車税 計算", desc: "일본 자동차세·중량세·경자동차세 계산기", site: "https://kuruma.rundevelrun.com/", play: play("jidoshazei") },
