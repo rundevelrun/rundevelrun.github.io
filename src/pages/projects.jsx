@@ -16,7 +16,7 @@ const APPS = [
   { icon: "jareneko-app.webp", name: "골목냥 놀이대장 (じゃれねこ社長)", desc: "고양이 60마리와 장난감으로 노는 탭 RPG", play: play("jareneko") },
   { icon: "kanjiyomi-app.webp", name: "漢字読みクイズ", desc: "일본 상용한자 2,136자 읽기 퀴즈", play: play("kanjiyomi") },
   { icon: "nekopittan-app.webp", name: "딱맞냥 (ねこぴったん)", desc: "고양이를 상자에 빈틈없이 채우는 퍼즐 게임", play: play("nekopittan") },
-  { icon: "ohiruneko-app.webp", name: "낮잠냥 (ひなたねこ)", desc: "고양이를 방석 옆에 앉히는 논리 퍼즐 게임", play: play("ohiruneko") },
+  { icon: "ohiruneko-app.webp", name: "낮잠냥 (ひなたねこ)", desc: "고양이를 방석 옆에 앉히는 논리 퍼즐 게임", play: play("ohiruneko"), ios: "6842732241" },
   { icon: "tedori-app.webp", name: "手取り計算", desc: "일본 연봉·월급 실수령액(手取り) 계산기", play: play("tedori") },
   { icon: "furusato-app.webp", name: "ふるさと納税 上限額", desc: "후루사토 납세 공제 한도액 계산기", play: play("furusato") },
   { icon: "jidoshazei-app.webp", name: "自動車税 計算", desc: "일본 자동차세·중량세·경자동차세 계산기", play: play("jidoshazei") },
