@@ -13,7 +13,7 @@ const APPS = [
   { icon: "catnap-app.webp", name: "쿨쿨냥 (すやすやねこ)", desc: "줄·칸·무늬마다 고양이 한 마리씩 재우는 논리 퍼즐", play: play("catnap") },
   { icon: "pokaham-app.webp", name: "최애바인더 (推しバインダー)", desc: "최애 영상·포카를 바인더처럼 모으고 링크로 공유", play: play("pokaham") },
   { icon: "nanpure-app.webp", name: "낮잠냥 스도쿠 (ひなたねこナンプレ)", desc: "푸는 동안 광고 없는 큰 글씨 스도쿠", play: play("nanpure") },
-  { icon: "jareneko-app.webp", name: "골목냥 놀이대장 (じゃれねこ社長)", desc: "고양이 60마리와 장난감으로 노는 탭 RPG", play: play("jareneko") },
+  { icon: "jareneko-app.webp", name: "골목냥 놀이대장 (じゃれねこ社長)", desc: "고양이 30마리와 장난감으로 노는 방치형 탭 RPG", play: play("jareneko"), ios: "6842762994" },
   { icon: "kanjiyomi-app.webp", name: "漢字読みクイズ", desc: "일본 상용한자 2,136자 읽기 퀴즈", play: play("kanjiyomi") },
   { icon: "nekopittan-app.webp", name: "딱맞냥 (ねこぴったん)", desc: "고양이를 상자에 빈틈없이 채우는 퍼즐 게임", play: play("nekopittan") },
   { icon: "ohiruneko-app.webp", name: "낮잠냥 (ひなたねこ)", desc: "고양이를 방석 옆에 앉히는 논리 퍼즐 게임", play: play("ohiruneko"), ios: "6842732241" },
